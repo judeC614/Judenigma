@@ -11,3 +11,7 @@ class rotors:
 #no plugboard file yet, so for now there will be no plugboard input
 
 #plugboard = open("plugboardIN.txt", "r", encoding="utf-8")
+
+r1 = rotors()
+r1.shifter = 4
+
