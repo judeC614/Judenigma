@@ -25,4 +25,4 @@ How Enigma works:
                 This is also true vice versa.
     
     Enigma Keypress Pipeline:
-        Key press sends electricity to the plugboard, it checks for a plug, if none then carry on, if there is one then it switches the letter. Then it gets sent to the rotor, 
+        Key press sends electricity to the plugboard, it checks for a plug, if none then carry on, if there is one then it switches the letter. Then it gets sent to the rotor, there are 3 rotors in total. It makes its way, 123 then 321. Then it gets sent back to the plugboard, checks for a plug, then lights up the letter. 
