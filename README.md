@@ -1,4 +1,4 @@
-JUDENIGMA (Jude's Enigma Machine)
+JUDE ENIGMA (Jude's Enigma Machine)
 
 Overview:
     Hello! My name is Jude Calope. I am a Computer Science student studying at the School of Arts and Sciences at Rutgers New Brunswick and this is my Enigma Machine!
